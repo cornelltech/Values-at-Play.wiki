@@ -39,9 +39,9 @@ Course readings are essential to the class. It is crucial for all students to co
 
 **Grading elements:** 
 
-Participation (both in-class and posting on Blackboard discussion): 		50%
+Participation (both in-class discussion and activities): 		        50%
 
-Project (design modifications inspired by values + ~2,000 word write-up):	50%
+Project (2,000 word discussion of VAP guided design modification):       	50%
 
 Students are expected to adhere to the Cornell Code of Academic Integrity.
 
@@ -60,7 +60,7 @@ Readings:
 
 
 
-*   Berlin, 'Crooked Timber'
+*   Berlin, _Crooked Timber_ Chapter 1 'The Pursuit of an Ideal'
 *   Friedman and Nissenbaum, Bias in 'Computer Systems'
 *   _Values at Play_, chapter 1
 
