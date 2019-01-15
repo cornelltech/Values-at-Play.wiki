@@ -122,7 +122,7 @@ Readings:
 
 
 
-*   _Values at Play_, chapter 6
+*   _Values at Play_, chapter 7
 
 **February 12 – VAP Framework (Verification)**
 
