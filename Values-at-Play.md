@@ -60,7 +60,7 @@ Readings:
 
 
 
-*   Berlin, _Crooked Timber_ Chapter 1 'The Pursuit of an Ideal'
+*   Berlin, _Crooked Timber_ 
 *   Friedman and Nissenbaum, Bias in 'Computer Systems'
 *   _Values at Play_, chapter 1
 
