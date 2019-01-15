@@ -76,6 +76,7 @@ Readings:
 
 
 *   _Values at Play_, chapter 4
+*.  _Values at PLay_, chapter 5
 
 **January 29 – VAP Framework (Discovery)**
 
@@ -94,7 +95,7 @@ Readings:
 
 
 
-*   _Values at Play_, chapter 5
+*   _Values at Play_, chapter 6
 *   Shilton, 'Engaging Values Despite Neutrality'
 
 **February 5** – **VAP Framework (Implementation)**
