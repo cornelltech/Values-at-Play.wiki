@@ -37,6 +37,8 @@ Classes will comprise a variety of activity including instructor presentation, g
 
 Course readings are essential to the class. It is crucial for all students to complete reading assignments _before_ class meetings. I strongly encourage written notes annotated with page numbers, both to engage in discussion and, later, as sources written work. Students will be asked to post on the course website discussion threads. Readings vary considerably in discipline and level of difficulty; how challenging they are to students will depend on respective background familiarity with concepts, theories, and arguments. How much students benefit and learn from this course will depend heavily on how much efforts you invest in grappling and mastering the readings. 
 
+[The readings for the course are available HERE](https://drive.google.com/drive/folders/14cWteyxHV78jsmDJzjYojpo5Aet-1zrC)
+
 **Grading elements:** 
 
 Participation (both in-class discussion and activities): 		        50%
