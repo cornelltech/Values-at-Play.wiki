@@ -63,7 +63,6 @@ Readings:
 
 
 *   Berlin, _Crooked Timber_ chapter 1 'The Pursuit of an Ideal' 
-*   Friedman and Nissenbaum, Bias in 'Computer Systems'
 *   _Values at Play_, chapter 1
 
 **January 24** – **VAP Framework (Discovery)**
@@ -76,7 +75,7 @@ Readings:
 Readings:
 
 
-
+*   Friedman and Nissenbaum, Bias in 'Computer Systems'
 *   _Values at Play_, chapter 4
 *   _Values at Play_, chapter 5
 
